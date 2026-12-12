@@ -6,8 +6,8 @@ settings:
 
 devDependencies:
   '@tidbcloud/serverless':
-    specifier: 0.0.3
-    version: 0.0.3
+    specifier: 0.3.0
+    version: 0.3.0
   '@tsconfig/node14':
     specifier: ^1.0.3
     version: 1.0.3
@@ -275,8 +275,8 @@ packages:
       fastq: 1.15.0
     dev: true
 
-  /@tidbcloud/serverless@0.0.3:
-    resolution: {integrity: sha512-s/Lj6Z2/bYd9ljHSh2tLElaXgVQj+HtMV8srw5rO2kV0DGtePzJwd2Cx6JEeo2ZmdqZa7BX/Vn8wdDEOh/hyqA==}
+  /@tidbcloud/serverless@0.3.0:
+    resolution: {integrity: sha512-SrTqKNPuskV8GTm574d9otox8GAKXrsoF5NfQ5fiDirR+ao+eE6O2pfWr5zLhmFLQRbeuT8SKaUD+JOK0Z7gyQ==}
     engines: {node: '>=16'}
     dev: true
 
