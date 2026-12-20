@@ -12,8 +12,8 @@ devDependencies:
     specifier: ^1.0.3
     version: 1.0.3
   kysely:
-    specifier: ^0.26.3
-    version: 0.26.3
+    specifier: ^0.28.0
+    version: 0.28.21
   prettier:
     specifier: ^2.7.1
     version: 2.7.1
@@ -566,9 +566,9 @@ packages:
     engines: {node: '>=10'}
     dev: true
 
-  /kysely@0.26.3:
-    resolution: {integrity: sha512-yWSgGi9bY13b/W06DD2OCDDHQmq1kwTGYlQ4wpZkMOJqMGCstVCFIvxCCVG4KfY1/3G0MhDAcZsip/Lw8/vJWw==}
-    engines: {node: '>=14.0.0'}
+  /kysely@0.28.21:
+    resolution: {integrity: sha512-W24mElsohe6sKcJrTXGynjRx/mMtRLTGS7FiIYJOue1ODSUmu/Wj8HaQmEo994VXRK+S7kaRBVKs7nfAtGBiXQ==}
+    engines: {node: '>=20.0.0'}
     dev: true
 
   /lilconfig@2.1.0:
