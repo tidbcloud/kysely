@@ -9,8 +9,8 @@ devDependencies:
     specifier: 0.0.3
     version: 0.0.3
   '@tsconfig/node14':
-    specifier: ^1.0.3
-    version: 1.0.3
+    specifier: ^14.0.0
+    version: 14.1.10
   kysely:
     specifier: ^0.26.3
     version: 0.26.3
@@ -280,8 +280,8 @@ packages:
     engines: {node: '>=16'}
     dev: true
 
-  /@tsconfig/node14@1.0.3:
-    resolution: {integrity: sha512-ysT8mhdixWK6Hw3i1V2AeRqZ5WfXg1G43mqoYlM2nc6388Fq5jcXyr5mRsqViLx/GJYdoL0bfXD8nmF+Zn/Iow==}
+  /@tsconfig/node14@14.1.10:
+    resolution: {integrity: sha512-9b+RBUsLHwnJgBsVIpH147+J7MVsP9pU1RvJl1352HkmtnES4AaDJrVd94YhUtNg+NaGyoOejWq5o7T++0wPhg==}
     dev: true
 
   /any-promise@1.3.0:
